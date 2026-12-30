@@ -6,11 +6,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798086751,
-        "narHash": "sha256-DSP2R+lKSqjG4eD/G/oBdEUSXdZAVpUMhJHIjnIyXRM=",
+        "lastModified": 1798350769,
+        "narHash": "sha256-mhFgdTUnLf6Il4ufdILiEfMYWCVEFzYIcQuwvmyaIhg=",
         "owner": "electrikmilk",
         "repo": "cherri",
-        "rev": "3c2294752c0ae0aabc6931de86c45c741c9079e8",
+        "rev": "6e9ed84f70054faa22dfb889fc63a87595f669d6",
         "type": "github"
       },
       "original": {
